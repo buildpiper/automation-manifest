@@ -2,7 +2,7 @@ apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
   name: testdefulthpadata
-  namespace: dev1
+  namespace: dev
   labels:
     app: test-hpa
     created-by: buildpiper
