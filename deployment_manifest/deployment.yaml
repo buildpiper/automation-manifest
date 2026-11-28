@@ -1,17 +1,17 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: svc-c1-manifest-git-nohooks-mtb83-qa-qacommunity
+  name: auto-helm-service-dev-devcommunity
   namespace: dev
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: svc-c1-manifest-git-nohooks-mtb83-qa-qacommunity
+      app: auto-helm-service-dev-devcommunity
   template:
     metadata:
       labels:
-        app: svc-c1-manifest-git-nohooks-mtb83-qa-qacommunity
+        app: auto-helm-service-dev-devcommunity
     spec:
       containers:
         - name: nginx
