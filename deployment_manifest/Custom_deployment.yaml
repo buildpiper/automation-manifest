@@ -1,20 +1,20 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: gitdeployemntservicemanifest-qa-qacommunity
+  name: auto-helm-service-dev-devcommunity
   labels:
-    app: gitdeployemntservicemanifest-qa-qacommunity
+    app: auto-helm-service-dev-devcommunity
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: gitdeployemntservicemanifest-qa-qacommunity
+      app: auto-helm-service-dev-devcommunity
   template:
     metadata:
       labels:
-        app: gitdeployemntservicemanifest-qa-qacommunity
+        app: auto-helm-service-dev-devcommunity
     spec:
       containers:
-        - name: gitdeployemntservicemanifest-qa-qacommunity
-          image: busybox:1.36
+        - name: auto-helm-service-dev-devcommunity
+          image: busybox:latest
           command: ["sh", "-c", "sleep 3600"]
