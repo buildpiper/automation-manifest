@@ -1,0 +1,20 @@
+# Used by the automated tests (service accounts and a ConfigMap from Git).
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: automation-git-account
+  namespace: dev
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: automation-git-account-edit
+  namespace: dev
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: automation-git-configmap
+  namespace: dev
+data:
+  LOG_LEVEL: "info"
